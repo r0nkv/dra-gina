@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Propuesta digital para la Dra. Gina</title>
+<meta name="description" content="Una propuesta para modernizar la atención de tu consulta odontológica y facilitar la experiencia de tus pacientes.">
+<!-- Propuesta privada: se pide a los buscadores que no la indexen -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@500;600;700;800&family=Wix+Madefor+Text:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Iconos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-diente" viewBox="0 0 24 24"><path d="M12 5.2c-1.6-1.3-3.3-1.7-4.8-1.2C4.9 4.8 4 7 4.3 9.4c.2 1.9 1 3 1.4 4.8.4 1.9.5 5.8 2.2 5.8 1.6 0 1.5-5 4.1-5s2.5 5 4.1 5c1.7 0 1.8-3.9 2.2-5.8.4-1.8 1.2-2.9 1.4-4.8C20 7 19.1 4.8 16.8 4c-1.5-.5-3.2-.1-4.8 1.2Z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5 4.8 16A8.5 8.5 0 1 1 8 19.2l-4.5 1.3Z"/><path d="M9 8.2c-.5.6-.6 1.5 0 2.7.9 1.9 2.3 3.2 4.2 3.9 1 .3 1.9.1 2.4-.6l.2-.8-2-1-.9.900c-1.2-.5-2-1.3-2.5-2.400l.8-.9-.8-2-.9-.1-.5.300Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-der" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11.500A7 7 0 0 0 5 9.500C5 14.7 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10h16M8.5 3.500v4M15.5 3.500v4"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.500a11 11 0 0 0 6 6l1.5-2 4 1.500v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4 6.2 2 2 0 0 1 6 4Z"/></symbol>
+    <symbol id="i-ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.500L19 7.5"/></symbol>
+    <symbol id="i-persona" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1-4 4-6 7.5-6s6.5 2 7.5 6"/></symbol>
+    <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.500c5 5 5 12 0 17M12 3.500c-5 5-5 12 0 17"/></symbol>
+  </defs>
+</svg>
+
+<a class="salto" href="#contenido">Ir al contenido</a>
+
+<header class="barra" id="barra">
+  <div class="ancho barra__in">
+    <a class="marca" href="#inicio">
+      <svg class="ico marca__ico"><use href="#i-diente"/></svg>
+      <span><small>Consulta Odontológica</small>Dra. Gina</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Secciones de la propuesta">
+      <a href="#experiencia">Tu página</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#reservas">Citas</a>
+      <a href="#asistente">Asistente</a>
+      <a href="#visibilidad">Visibilidad</a>
+      <a href="#inversion">Inversión</a>
+      <a href="#plan">Plazos</a>
+    </nav>
+  </div>
+  <i class="avance" id="avance" aria-hidden="true"></i>
+</header>
+
+<main id="contenido">
+
+<!-- 1. PORTADA -->
+<section class="portada" id="inicio">
+  <figure class="portada__foto">
+    <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1400&q=72"
+         srcset="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=800&q=68 800w, https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1400&q=72 1400w, https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=2000&q=72 2000w"
+         sizes="(min-width: 900px) 55vw, 160vw" alt="Consulta odontológica luminosa con sillón turquesa" fetchpriority="high">
+    <figcaption>Fotografía referencial</figcaption>
+  </figure>
+  <div class="portada__texto">
+    <p class="dedicatoria">
+      <img src="assets/dra-gina-retrato.webp" width="52" height="52" alt="Dra. Gina">
+      <span><b>Propuesta personalizada</b>Para la Dra. Gina, en Larapinta, Lampa</span>
+    </p>
+    <h1>Una consulta más conectada. Una atención más sencilla.</h1>
+    <p class="bajada">Una propuesta para modernizar la atención de tu consulta odontológica y facilitar la experiencia de tus pacientes.</p>
+    <a class="btn btn--pri" href="#oportunidad">Descubrir la propuesta <svg class="ico"><use href="#i-flecha"/></svg></a>
+  </div>
+</section>
+
+<!-- 2. SITUACIÓN ACTUAL -->
+<section class="sec" id="oportunidad">
+  <div class="ancho">
+    <div class="cab">
+      <h2>Una oportunidad para mejorar la experiencia de atención.</h2>
+      <p>Hoy tus pacientes ya te escriben por WhatsApp. Sobre esa cercanía podemos construir cuatro mejoras.</p>
+    </div>
+    <div class="opor">
+      <article class="op op--a rev">
+        <div class="op__v" aria-hidden="true">
+          <div class="v-busca"><svg class="ico"><use href="#i-lupa"/></svg><span class="v-tipeo">dentista en Larapinta</span></div>
+          <div class="v-res"><svg class="ico"><use href="#i-pin"/></svg><span><b>Dra. Gina</b>Av. Los Halcones 1283</span></div>
+        </div>
+        <h3>Presencia digital</h3>
+        <p>Que nuevos pacientes del sector encuentren tu consulta cuando la necesiten.</p>
+      </article>
+      <article class="op op--b rev">
+        <div class="op__v" aria-hidden="true">
+          <ul class="v-lista"><li>Prestaciones</li><li>Dirección</li><li>Contacto</li></ul>
+        </div>
+        <h3>Información</h3>
+        <p>Tratamientos y datos de contacto reunidos en un solo lugar.</p>
+      </article>
+      <article class="op op--c rev">
+        <div class="op__v" aria-hidden="true">
+          <div class="v-cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <h3>Agendamiento</h3>
+        <p>Pedir una hora en pocos pasos, con los datos que necesitas para responder.</p>
+      </article>
+      <article class="op op--d rev">
+        <div class="op__v op__v--noche" aria-hidden="true">
+          <span class="v-hora">22:47</span>
+          <span class="glb glb--in">Hola, ¿dónde queda la consulta?</span>
+          <span class="glb glb--out">En Av. Los Halcones 1283, Larapinta.</span>
+        </div>
+        <h3>Atención</h3>
+        <p>Respuestas a las preguntas frecuentes, incluso fuera del horario laboral.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. NUEVA EXPERIENCIA DIGITAL -->
+<section class="sec sec--salvia" id="experiencia">
+  <div class="ancho exp">
+    <div class="exp__txt">
+      <h2>Así podría verse tu página.</h2>
+      <p>Tócala y recórrela como lo haría un paciente. Es una muestra: textos, fotos y colores se definen contigo.</p>
+      <div class="exp__tabs" role="group" aria-label="Partes de la página de ejemplo">
+        <button data-vista="inicio" aria-pressed="true"><b>Presentación</b><span>Quién eres y cómo es tu consulta</span></button>
+        <button data-vista="prestaciones" aria-pressed="false"><b>Prestaciones</b><span>Tu catálogo, siempre actualizado</span></button>
+        <button data-vista="ubicacion" aria-pressed="false"><b>Ubicación</b><span>Cómo llegar y cómo contactarte</span></button>
+        <button data-vista="cita" aria-pressed="false"><b>Solicitar cita</b><span>Una solicitud simple y ordenada</span></button>
+        <button data-vista="whatsapp" aria-pressed="false"><b>WhatsApp</b><span>La conversación parte con contexto</span></button>
+      </div>
+    </div>
+
+    <div class="tel-escena">
+      <div class="tel" id="tel" aria-label="Muestra de la futura página web">
+        <div class="tel__url"><svg class="ico"><use href="#i-web"/></svg>Página de ejemplo</div>
+        <div class="tel__cab"><svg class="ico"><use href="#i-diente"/></svg><b>Dental Los Halcones</b></div>
+        <div class="tel__cuerpo">
+
+          <div class="vista on" data-v="inicio">
+            <div class="m-hero">
+              <img src="https://images.unsplash.com/photo-1445527815219-ecbfec67492e?auto=format&fit=crop&w=700&q=65" alt="Sala de atención dental" loading="lazy">
+              <div><h4>Cuidamos tu sonrisa en Larapinta</h4><button data-ir="cita">Solicitar una cita</button></div>
+            </div>
+            <div class="m-dra">
+              <img src="assets/dra-gina.webp" alt="Dra. Gina en su consulta" loading="lazy">
+              <div><b>Dra. Gina</b><span>Odontóloga</span><p>Aquí irá tu presentación, escrita contigo.</p></div>
+            </div>
+            <div class="m-atajos">
+              <button data-ir="prestaciones">Prestaciones <svg class="ico"><use href="#i-der"/></svg></button>
+              <button data-ir="ubicacion">Cómo llegar <svg class="ico"><use href="#i-der"/></svg></button>
+            </div>
+          </div>
+
+          <div class="vista" data-v="prestaciones">
+            <h4 class="m-t">Prestaciones</h4>
+            <ul class="m-lista" id="mockLista"></ul>
+          </div>
+
+          <div class="vista" data-v="ubicacion">
+            <h4 class="m-t">Ubicación y contacto</h4>
+            <svg class="mapa" viewBox="0 0 300 180" role="img" aria-label="Mapa ilustrativo de Av. Los Halcones entre Los Lotos y Las Verónicas">
+              <rect width="300" height="180" fill="#E6EDE1"/>
+              <g fill="#F6F8F2"><rect x="-10" y="-10" width="72" height="84" rx="8"/><rect x="88" y="-10" width="124" height="84" rx="8"/><rect x="238" y="-10" width="80" height="84" rx="8"/><rect x="-10" y="108" width="72" height="84" rx="8"/><rect x="88" y="108" width="124" height="84" rx="8"/><rect x="238" y="108" width="80" height="84" rx="8"/></g>
+              <rect x="100" y="120" width="46" height="46" rx="8" fill="#C9D8C4"/>
+              <g fill="#fff"><rect y="78" width="300" height="26"/><rect x="66" width="18" height="180"/><rect x="216" width="18" height="180"/></g>
+              <g font-family="Wix Madefor Text,sans-serif" font-size="10" font-weight="600" fill="#45605F"><text x="92" y="95">Av. Los Halcones</text><text transform="translate(78 62) rotate(-90)">Los Lotos</text><text transform="translate(228 66) rotate(-90)">Las Verónicas</text></g>
+              <g transform="translate(180 72)"><path d="M0 0S-15-14-15-26a15 15 0 0 1 30 0C15-14 0 0 0 0Z" fill="#0E4A54"/><circle cy="-26" r="5.5" fill="#fff"/></g>
+            </svg>
+            <p class="m-dato"><svg class="ico"><use href="#i-pin"/></svg><span><b>Av. Los Halcones 1283</b>Larapinta, Lampa</span></p>
+            <p class="m-dato"><svg class="ico"><use href="#i-tel"/></svg><span><b>+56 9 4843 5486</b>+56 9 4558 3136</span></p>
+            <p class="m-nota">Mapa ilustrativo. Horarios por confirmar.</p>
+          </div>
+
+          <div class="vista" data-v="cita">
+            <h4 class="m-t">Solicitar una cita</h4>
+            <p class="m-lbl">¿Qué necesitas?</p>
+            <div class="m-op" data-grupo><button aria-pressed="true">Evaluación</button><button aria-pressed="false">Limpieza</button><button aria-pressed="false">Ortodoncia</button><button aria-pressed="false">Otro</button></div>
+            <p class="m-lbl">¿Qué día prefieres?</p>
+            <div class="m-dias" id="mockDias" data-grupo></div>
+            <p class="m-lbl">¿En qué horario?</p>
+            <div class="m-op" data-grupo><button aria-pressed="true">Mañana</button><button aria-pressed="false">Tarde</button></div>
+            <button class="m-cta" data-ir="whatsapp">Continuar</button>
+          </div>
+
+          <div class="vista vista--wa" data-v="whatsapp">
+            <p class="m-nota">Así comenzaría la conversación</p>
+            <span class="glb glb--out">Hola, Dra. Gina. Vi su página y quisiera solicitar una hora de evaluación.</span>
+            <span class="glb glb--in">¡Hola! Gracias por escribir. ¿Qué día te acomoda?</span>
+            <span class="glb glb--out">El jueves en la mañana, si se puede.</span>
+            <span class="glb glb--in">Perfecto, reviso la agenda y te confirmo por aquí.</span>
+            <p class="m-nota">Mensajes de ejemplo</p>
+          </div>
+        </div>
+        <button class="tel__wa" data-ir="whatsapp" aria-label="Ver ejemplo de WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. CATÁLOGO -->
+<section class="sec" id="catalogo">
+  <div class="ancho">
+    <div class="cab">
+      <h2>Tus tratamientos, claros y a mano.</h2>
+      <p>Cada paciente podría conocer lo que ofreces antes de escribirte. Toca una tarjeta para ver su ficha.</p>
+      <p class="aviso"><b>Ejemplo de catálogo.</b> Armado a partir de tus publicaciones actuales. Nombres, textos y valores se confirman contigo.</p>
+    </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar catálogo"></div>
+    <div class="cat" id="cat"></div>
+  </div>
+</section>
+
+<dialog class="ficha" id="ficha" aria-labelledby="fichaT">
+  <button class="ficha__x" id="fichaX" aria-label="Cerrar ficha"><svg class="ico"><use href="#i-x"/></svg></button>
+  <div class="ficha__ico" id="fichaI"></div>
+  <h3 id="fichaT"></h3>
+  <p id="fichaD"></p>
+  <dl><div><dt>Duración</dt><dd>Por definir contigo</dd></div><div><dt>Valor</dt><dd>Por definir contigo</dd></div></dl>
+  <button class="btn btn--pri" id="fichaB">Probar solicitud de hora</button>
+  <small>Ficha de ejemplo con texto provisional.</small>
+</dialog>
+
+<!-- 5. AGENDAMIENTO -->
+<section class="sec sec--blanca" id="reservas">
+  <div class="ancho res">
+    <div class="res__txt">
+      <h2>Solicitar una hora, de forma sencilla.</h2>
+      <p>Completa el formulario como si fueras paciente y mira cómo avanza el proceso.</p>
+      <ol class="flujo" id="flujo">
+        <li class="ahora"><i><svg class="ico"><use href="#i-ok"/></svg></i><span><b>Paciente</b>Deja su nombre y teléfono</span></li>
+        <li><i><svg class="ico"><use href="#i-ok"/></svg></i><span><b>Selecciona atención</b>Elige un motivo general</span></li>
+        <li><i><svg class="ico"><use href="#i-ok"/></svg></i><span><b>Consulta disponibilidad</b>Propone día y horario</span></li>
+        <li><i><svg class="ico"><use href="#i-ok"/></svg></i><span><b>Solicita hora</b>Envía su solicitud</span></li>
+        <li><i><svg class="ico"><use href="#i-ok"/></svg></i><span><b>Recibe confirmación</b>Tú decides y confirmas</span></li>
+      </ol>
+    </div>
+    <div class="res__caja">
+      <div class="mini" id="mini" aria-hidden="true"><span id="miniT">Paso 1 de 5: Paciente</span><i></i></div>
+      <form class="form" id="form" novalidate autocomplete="off">
+        <p class="etq">Formulario demostrativo</p>
+        <div class="campo"><label for="fNombre">Nombre</label><input id="fNombre" name="nombre" type="text" maxlength="60" placeholder="Nombre y apellido"><em id="eNombre"></em></div>
+        <div class="campo"><label for="fTel">Teléfono</label><input id="fTel" name="tel" type="tel" inputmode="tel" maxlength="18" placeholder="+56 9 1234 5678"><em id="eTel"></em></div>
+        <div class="campo"><label for="fMotivo">Motivo general de consulta</label><select id="fMotivo" name="motivo"><option value="">Selecciona una opción</option></select><em id="eMotivo"></em></div>
+        <div class="campo"><label for="fFecha">Fecha preferida</label><input id="fFecha" name="fecha" type="date"><em id="eFecha"></em></div>
+        <fieldset class="campo"><legend>Horario preferido</legend>
+          <div class="seg"><label><input type="radio" name="horario" value="En la mañana"><span>Mañana</span></label><label><input type="radio" name="horario" value="En la tarde"><span>Tarde</span></label><label><input type="radio" name="horario" value="Cualquier horario"><span>Me da igual</span></label></div><em id="eHorario"></em>
+        </fieldset>
+        <button class="btn btn--pri btn--full" type="submit">Solicitar hora</button>
+        <p class="nota">Es una demostración: nada se envía ni se guarda. Tampoco pedimos información clínica.</p>
+      </form>
+      <div class="listo" id="listo" hidden tabindex="-1">
+        <p class="etq">Vista previa, no es una reserva real</p>
+        <h3>Así te llegaría la solicitud</h3>
+        <div class="listo__wa"><div class="glb glb--in" id="listoMsg"></div></div>
+        <p>Tú revisas tu agenda y respondes. La hora queda tomada solo cuando la confirmas.</p>
+        <button class="btn btn--sec btn--full" id="otra" type="button">Probar otra vez</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ASISTENTE -->
+<section class="sec sec--petroleo" id="asistente">
+  <div class="ancho asi">
+    <div class="asi__txt">
+      <h2>Tu recepción digital, disponible las 24 horas.</h2>
+      <p>Mientras atiendes o descansas, un asistente puede orientar a quien escribe. Pregúntale algo.</p>
+    </div>
+    <div class="chat" id="chat">
+      <div class="chat__cab"><span class="chat__av"><svg class="ico"><use href="#i-diente"/></svg></span><span><b>Asistente de la consulta</b>Demostración con respuestas de ejemplo</span><button id="chatR" type="button">Reiniciar</button></div>
+      <div class="chat__log" id="chatLog" role="log" aria-live="polite" tabindex="0" aria-label="Conversación de ejemplo"></div>
+      <div class="chat__chips" id="chatChips"></div>
+      <form class="chat__in" id="chatF" autocomplete="off"><input id="chatI" type="text" maxlength="140" placeholder="Escribe tu pregunta" aria-label="Escribe tu pregunta"><button aria-label="Enviar"><svg class="ico"><use href="#i-enviar"/></svg></button></form>
+      <p class="chat__pie">No realiza diagnósticos ni sustituye la evaluación odontológica.</p>
+    </div>
+    <div class="versiones">
+      <div><h3>Lo que ves aquí</h3><ul><li>Respuestas escritas de antemano</li><li>Funciona solo dentro de esta página</li><li>No está conectado a WhatsApp ni a tu agenda</li></ul></div>
+      <div><h3>Una versión futura</h3><ul><li>IA que entiende preguntas escritas con libertad</li><li>Conexión con el WhatsApp de la consulta</li><li>Paso a una persona cuando haga falta</li></ul><p>Requiere integraciones y se cotiza por separado.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. VISIBILIDAD -->
+<section class="sec" id="visibilidad">
+  <div class="ancho">
+    <div class="cab">
+      <h2>Hagamos que más personas conozcan tu consulta.</h2>
+      <p>Tres líneas de trabajo que se apoyan entre sí, enfocadas en tu sector.</p>
+    </div>
+    <div class="vis">
+      <article class="rev">
+        <div class="vis__t"><h3>Google</h3><p>Mejorar tu presencia en búsquedas locales y mapas, con datos completos y al día.</p></div>
+        <div class="demo" aria-label="Ejemplo de ficha en búsquedas locales">
+          <svg class="mapa" viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" fill="#E6EDE1"/><g stroke="#fff" fill="none"><path d="M-10 96C70 80 190 104 310 70" stroke-width="16"/><path d="M70-10 92 160M212-10l16 170M-10 34 310 18" stroke-width="9"/><path d="M150-10l8 170" stroke-width="5"/></g><path d="M238 100h70v60h-64Z" fill="#C9D8C4"/><path d="M-10 118h80l6 50h-90Z" fill="#CFE8E5"/><g transform="translate(168 86)"><path d="M0 0S-17-16-17-30a17 17 0 0 1 34 0C17-16 0 0 0 0Z" fill="#0E4A54"/><circle cy="-30" r="6" fill="#fff"/></g></svg>
+          <div class="demo__c"><b>Dental Los Halcones</b><span>Consulta odontológica<br>Av. Los Halcones 1283, Lampa</span>
+            <div class="demo__acc"><span><svg class="ico"><use href="#i-der"/></svg>Llegar</span><span><svg class="ico"><use href="#i-tel"/></svg>Llamar</span><span><svg class="ico"><use href="#i-web"/></svg>Sitio</span></div></div>
+        </div>
+        <p class="pie">Ejemplo de ficha en el mapa</p>
+      </article>
+      <article class="rev">
+        <div class="vis__t"><h3>Redes sociales</h3><p>Contenido educativo y presentación de servicios, con una imagen coherente.</p></div>
+        <div class="demo" aria-label="Ejemplo de publicación">
+          <div class="demo__u"><img src="assets/dra-gina-retrato.webp" alt="" loading="lazy"><b>Dental Los Halcones</b></div>
+          <div class="post"><img src="https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?auto=format&fit=crop&w=700&h=700&q=68" alt="Cepillos de dientes de bambú en un frasco" loading="lazy"><strong>¿Cada cuánto cambias tu cepillo?</strong></div>
+          <div class="demo__c"><p>En general, cada 3 a 4 meses, o antes si las cerdas están gastadas. ¿Cuándo cambiaste el tuyo?</p></div>
+        </div>
+        <p class="pie">Ejemplo de publicación</p>
+      </article>
+      <article class="rev">
+        <div class="vis__t"><h3>Publicidad digital</h3><p>Campañas en Facebook e Instagram orientadas a Larapinta y alrededores.</p></div>
+        <div class="demo" aria-label="Ejemplo de anuncio">
+          <div class="demo__u"><img src="assets/dra-gina-retrato.webp" alt="" loading="lazy"><b>Dental Los Halcones<small>Publicidad</small></b></div>
+          <div class="ad"><svg class="ad__d" aria-hidden="true"><use href="#i-diente"/></svg><strong>Tu dentista, cerca de casa.</strong><span><svg class="ico"><use href="#i-pin"/></svg>Larapinta, Lampa</span></div>
+          <div class="demo__c demo__cta"><p>Agenda tu evaluación con la Dra. Gina.</p><span>Enviar mensaje</span></div>
+        </div>
+        <p class="pie">Ejemplo de anuncio</p>
+      </article>
+    </div>
+    <p class="nota nota--c">Los resultados dependen de muchos factores y no se pueden garantizar. Por eso cada mes recibirías un informe con lo realizado.</p>
+  </div>
+</section>
+
+<!-- 8. INVERSIÓN -->
+<section class="sec sec--salvia" id="inversion">
+  <div class="ancho">
+    <div class="cab">
+      <h2>Una inversión clara, sin letra chica.</h2>
+      <p>Valores en pesos chilenos. Lo que se paga a terceros aparece por separado.</p>
+    </div>
+    <div class="inv">
+      <article class="pre pre--osc">
+        <h3>Implementación inicial</h3>
+        <p class="valor">$220.000 <small>pago único</small></p>
+        <ul class="oks"><li>Página web</li><li>Catálogo digital</li><li>Configuración de WhatsApp Business</li><li>Sistema básico de solicitudes de citas</li><li>Configuración de presencia digital</li><li>Respuestas automáticas básicas</li></ul>
+      </article>
+      <article class="pre">
+        <h3>Administración mensual</h3>
+        <p class="valor">$120.000 <small>al mes</small></p>
+        <ul class="oks"><li>8 publicaciones mensuales</li><li>4 piezas gráficas o historias adicionales</li><li>Gestión de redes sociales</li><li>Actualización de información</li><li>Seguimiento de consultas y reservas</li><li>Informe mensual</li></ul>
+      </article>
+      <article class="pub">
+        <div>
+          <h3>Publicidad digital</h3>
+          <p>Presupuesto sugerido de $50.000 a $100.000 mensuales. Se paga directamente a Meta y no está incluido en los honorarios.</p>
+          <label for="rango">Mueve el control para estimar tu mes</label>
+          <input id="rango" type="range" min="50000" max="100000" step="10000" value="50000">
+          <div class="pub__ex"><span>$50.000</span><span>$100.000</span></div>
+        </div>
+        <dl aria-live="polite">
+          <div><dt>Administración</dt><dd>$120.000</dd></div>
+          <div><dt>Publicidad, a Meta</dt><dd id="rPub">$50.000</dd></div>
+          <div class="tot"><dt>Estimado mensual</dt><dd id="rTot">$170.000</dd></div>
+        </dl>
+      </article>
+    </div>
+    <div class="ext">
+      <h3>Otros costos posibles</h3>
+      <dl>
+        <div><dt>Asistente de IA avanzado</dt><dd>Se cotiza por separado, según la infraestructura y las integraciones necesarias.</dd></div>
+        <div><dt>Dominio propio, opcional</dt><dd>Una dirección con tu nombre se paga cada año directamente al proveedor.</dd></div>
+        <div><dt>Alojamiento de la página</dt><dd>Puede comenzar en un servicio gratuito. Si más adelante necesitas otro, se informa antes.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 9. IMPLEMENTACIÓN -->
+<section class="sec" id="plan">
+  <div class="ancho">
+    <div class="cab"><h2>Cuatro semanas, paso a paso.</h2></div>
+    <ol class="linea">
+      <li class="rev"><b>Semana 1</b><h3>Conversar y planificar</h3><p>Reunimos la información y definimos el plan.</p></li>
+      <li class="rev"><b>Semana 2</b><h3>Construir</h3><p>Creamos la página web y el catálogo.</p></li>
+      <li class="rev"><b>Semana 3</b><h3>Conectar la atención</h3><p>Configuramos solicitudes de citas y respuestas.</p></li>
+      <li class="rev"><b>Semana 4</b><h3>Lanzar</h3><p>Publicamos y comenzamos el marketing.</p></li>
+    </ol>
+    <p class="nota nota--c">Tiempo estimado, sujeto a la disponibilidad de información y a tu aprobación en cada etapa.</p>
+  </div>
+</section>
+
+<!-- 10. CIERRE -->
+<section class="cierre" id="cierre">
+  <div class="ancho">
+    <img class="cierre__r" src="assets/dra-gina-retrato.webp" width="88" height="88" alt="Dra. Gina" loading="lazy">
+    <h2>El siguiente paso es construir una consulta más conectada.</h2>
+    <p>Esta propuesta es el punto de partida para desarrollar una experiencia digital que facilite la atención de tus pacientes y acompañe el crecimiento de tu consulta.</p>
+    <a class="btn btn--claro" data-wa href="https://wa.me/?text=Hola%2C%20quiero%20conversar%20sobre%20la%20propuesta." target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Quiero conversar sobre la propuesta</a>
+    <small>Propuesta preparada exclusivamente para la Dra. Gina. Las demostraciones usan contenido provisional.</small>
+  </div>
+</section>
+</main>
+
+<a class="flota" id="flota" data-wa href="https://wa.me/?text=Hola%2C%20quiero%20conversar%20sobre%20la%20propuesta." target="_blank" rel="noopener" aria-label="Conversar sobre la propuesta por WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
+
+<script src="script.js"></script>
+</body>
+</html>
